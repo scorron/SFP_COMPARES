@@ -1,0 +1,577 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+.AlignLeft { text-align: left; }
+.AlignCenter { text-align: center; }
+.AlignRight { text-align: right; }
+body { font-family: sans-serif; font-size: 11pt; }
+img.AutoScale { max-width: 100%; max-height: 100%; }
+td { vertical-align: top; padding-left: 4px; padding-right: 4px; }
+
+tr.SectionGap td { font-size: 4px; border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionAll td { border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionBegin td { border-left: none; border-top: none; border-right: 1px solid Black; }
+tr.SectionEnd td { border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionMiddle td { border-left: none; border-top: none; border-right: 1px solid Black; }
+tr.SubsectionAll td { border-left: none; border-top: none; border-bottom: 1px solid Gray; border-right: 1px solid Black; }
+tr.SubsectionEnd td { border-left: none; border-top: none; border-bottom: 1px solid Gray; border-right: 1px solid Black; }
+table.fc { border-top: 1px solid Black; border-left: 1px solid Black; width: 100%; font-family: monospace; font-size: 10pt; }
+td.TextItemInsigMod { color: #000000; background-color: #EEEEFF; }
+td.TextItemInsigOrphan { color: #000000; background-color: #FAEEFF; }
+td.TextItemNum { color: #696969; background-color: #F0F0F0; }
+td.TextItemSame { color: #000000; background-color: #FFFFFF; }
+td.TextItemSigMod { color: #000000; background-color: #FFE3E3; }
+td.TextItemSigOrphan { color: #000000; background-color: #F1E3FF; }
+.TextSegInsigDiff { color: #0000FF; }
+.TextSegReplacedDiff { color: #0000FF; font-style: italic; }
+.TextSegSigDiff { color: #FF0000; }
+td.TextItemInsigAdd { color: #000000; background-color: #EEEEFF; }
+td.TextItemInsigDel { color: #000000; background-color: #EEEEFF; text-decoration: line-through; }
+td.TextItemSigAdd { color: #000000; background-color: #FFE3E3; }
+td.TextItemSigDel { color: #000000; background-color: #FFE3E3; text-decoration: line-through; }
+</style>
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 7/23/2026 1:44:12 PM<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; All &nbsp;
+<br>
+Left file: C:\SFP\26B\sfa-26b-baseline-configuration-28v5-29\fundConfig\OB3Criteria\PLUS\2026-01-01.groovy &nbsp;
+<br>
+Right file: C:\SFP\26B - July 2026\SFA 26B July Baseline Configuration\fundConfig\OB3Criteria\PLUS\2026-01-01.groovy &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">/**</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">/**</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* CUSTOMER ATTENTION GUIDE</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* CUSTOMER ATTENTION GUIDE</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* ------------------------</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* ------------------------</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* Review this file in the following order:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* Review this file in the following order:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 1. Search for `isLoanLimitException()`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 1. Search for `isLoanLimitException()`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the first and most important decision point.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the first and most important decision point.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 2. Search for `financialPlan.filterFunds`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 2. Search for `financialPlan.filterFunds`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is where the script decides what counts as already-used Parent PLUS borrowing.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is where the script decides what counts as already-used Parent PLUS borrowing.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 3. Search for `20000.0` and `65000.0`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 3. Search for `20000.0` and `65000.0`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; These are the annual and aggregate Parent PLUS cap constants used by the</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; These are the annual and aggregate Parent PLUS cap constants used by the</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; delivered logic.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; delivered logic.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 4. Search for `withParentPlusAnnualRemainingEligibility` and</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 4. Search for `withParentPlusAnnualRemainingEligibility` and</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; `withParentPlusAggregateRemainingEligibility`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; `withParentPlusAggregateRemainingEligibility`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is where the computed remaining values are written back onto the</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is where the computed remaining values are written back onto the</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; PLUS override object.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; PLUS override object.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;* Practical framing:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* Practical framing:</td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;</span><span class="TextSegSigDiff">*</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">-</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">This</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">script</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">is</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">mostly</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">delivered</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">department</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">of</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">education</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">/</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">product</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">logic.</span></td>
+<td class="AlignCenter">+-</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;* - Customers are generally not expected to redesign the formulas here.</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;* - Customers are generally not expected to redesign the formulas here.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* - The main customer responsibility is to understand the upstream Loan Limit</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* - The main customer responsibility is to understand the upstream Loan Limit</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp;&nbsp; Exception behavior and confirm that the local fund-code structure makes the</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp;&nbsp; Exception behavior and confirm that the local fund-code structure makes the</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp;&nbsp; PLUS-family scoping behave as intended.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp;&nbsp; PLUS-family scoping behave as intended.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* In plain English:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* In plain English:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* - if PLUS has a valid loan limit exception, leave it alone</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* - if PLUS has a valid loan limit exception, leave it alone</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* - otherwise, calculate annual and lifetime remaining eligibility and store</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* - otherwise, calculate annual and lifetime remaining eligibility and store</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp;&nbsp; those values for downstream packaging</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp;&nbsp; those values for downstream packaging</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*/</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*/</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">//file:noinspection UnnecessaryQualifiedReference</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">//file:noinspection UnnecessaryQualifiedReference</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">@groovy.transform.BaseScript(com.oracle.sfp.scripting.api.sdk.autocomplete.Ob3CriteriaScript)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">@groovy.transform.BaseScript(com.oracle.sfp.scripting.api.sdk.autocomplete.Ob3CriteriaScript)</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">package CHANGE_ME // this should be updated to your actual package name</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">package CHANGE_ME // this should be updated to your actual package name</td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">-+</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.*</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.*</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.util.*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.util.*</td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">-+</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">import</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">java.math.RoundingMode</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Convert the generic award override object into the PLUS-specific view.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Convert the generic award override object into the PLUS-specific view.</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">def plusAwardInfo = awardInfo.asPlus()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def plusAwardInfo = awardInfo.asPlus()</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">-+</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">final</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">acyDisbursedDisbursements</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursements</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.getFund(fundCode)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.getInAcademicYear(acyNo)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.getCancelled(false)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.getWithStatus(&quot;DISBURSED&quot;)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.reach()</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">//</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">NOTE:</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">SOR</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">is</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">not</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">applicable</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">to</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Parent</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">PLUS</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// If the upstream process has already determined that the student has a valid</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// If the upstream process has already determined that the student has a valid</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Loan Limit Exception, this script does not apply the OB3 remaining-eligibility</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Loan Limit Exception, this script does not apply the OB3 remaining-eligibility</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// limits here. It simply returns the existing PLUS override object unchanged.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// limits here. It simply returns the existing PLUS override object unchanged.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">log.debug(&quot;OB3Config PLUS OB3 criteria script plusAwardInfo.isLoanLimitException() = {}&quot;, plusAwardInfo.isLoanLimitException())</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">log.debug(&quot;OB3Config PLUS OB3 criteria script plusAwardInfo.isLoanLimitException() = {}&quot;, plusAwardInfo.isLoanLimitException())</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">if (plusAwardInfo.isLoanLimitException()) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">if (plusAwardInfo.isLoanLimitException()) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; return plusAwardInfo</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; return plusAwardInfo</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">}</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">}</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// DELIVERED FEDERAL / PRODUCT LOGIC:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// DELIVERED FEDERAL / PRODUCT LOGIC:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Scope the student's current financial plan to PLUS funds only.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Scope the student's current financial plan to PLUS funds only.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// This is the script's definition of what already-packaged PLUS borrowing</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// This is the script's definition of what already-packaged PLUS borrowing</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">// should count against the new Parent PLUS limits.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// should count against the new Parent PLUS limits.</td>
+</tr>
+<tr class="SectionAll">
+<td class="TextItemInsigMod">def allCoOutputs = financialPlan.filterFunds {fc -&gt;</td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemInsigMod">def allCoOutputs = financialPlan.filterFunds {<span class="TextSegInsigDiff"> </span>fc -&gt;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; fc.startsWith(&quot;PLUS&quot;)</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; fc.startsWith(&quot;PLUS&quot;)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">}</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">}</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Restrict to the current academic year for the annual remaining calculation.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Restrict to the current academic year for the annual remaining calculation.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def acyCoOutputs = allCoOutputs.getInAcademicYear(acyNo)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def acyCoOutputs = allCoOutputs.getInAcademicYear(acyNo)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// DELIVERED DEPARTMENT OF EDUCATION / PRODUCT LOGIC:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// DELIVERED DEPARTMENT OF EDUCATION / PRODUCT LOGIC:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Remaining annual eligibility for Parent PLUS.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Remaining annual eligibility for Parent PLUS.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Formula:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Formula:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">//&nbsp;&nbsp; max(0, 20000 - current academic year PLUS usage)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">//&nbsp;&nbsp; max(0, 20000 - current academic year PLUS usage)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def ob3PlusAcyRemainingElig = [0.0, 20000.0 - acyCoOutputs.maxAmount].max()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def ob3PlusAcyRemainingElig = [0.0, 20000.0 - acyCoOutputs.maxAmount].max()</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// DELIVERED DEPARTMENT OF EDUCATION / PRODUCT LOGIC:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// DELIVERED DEPARTMENT OF EDUCATION / PRODUCT LOGIC:</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">// Remaining aggregate eligibility for Parent PLUS.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Remaining aggregate eligibility for Parent PLUS.</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod"><span class="TextSegSigDiff">//</span> <span class="TextSegSigDiff">Fo</span><span class="TextSegSigDiff">r</span><span class="TextSegSigDiff">mu</span><span class="TextSegSigDiff">la:</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">def</span> <span class="TextSegSigDiff">ob3PlusLifetimeRemainingElig</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegSigDiff">//</span><span class="TextSegInsigDiff">&nbsp;&nbsp; </span><span class="TextSegSigDiff">max(0,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">65000</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">-</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">all</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">ac</span><span class="TextSegSigDiff">ade</span>mi<span class="TextSegSigDiff">c</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">ye</span><span class="TextSegSigDiff">a</span><span class="TextSegSigDiff">r</span><span class="TextSegInsigDiff"> </span>PLUS<span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">usage</span>)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; </span><span class="TextSegInsigDiff"> </span><span class="TextSegInsigDiff"> </span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">dloan.startAggregateLoanLi</span>mi<span class="TextSegSigDiff">tCalculationForFunds([&quot;</span>PLUS<span class="TextSegSigDiff">&quot;]</span>)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.getRemainingAggregateEligibility(65000.0,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">dloan.getAggregateStudentRecipientParentPlusTotal())</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">//</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">If</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursed</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">amount</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">exceeds</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">the</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">new</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">limits</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">we</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">assume</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">this</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">is</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">a</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">mixed</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Interim</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">//</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">Exception</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">case</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">and</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">try</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">to</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">keep</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursed</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursements</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">final</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursedAmount</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">acyDisbursedDisbursements</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">.getTotalDisbursementAmount()</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">final</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">currentLimit</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">[</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">ob3PlusAcyRemainingElig,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">ob3PlusLifetimeRemainingElig</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">].min()</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">if</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">(disbursedAmount</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&gt;</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">currentLimit)</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">{</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">plusAwardInfo</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">plusAwardInfo.withLoanLimitException(true)</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span><span class="TextSegSigDiff">ob3PlusAcyRemainingElig</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">=</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">[ob3PlusAcyRemainingElig,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursedAmount].max()</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSigMod"><span class="TextSegSigDiff">def</span><span class="TextSegInsigDiff"> </span>ob3PlusLifetimeRemainingElig = [<span class="TextSegSigDiff">0.0,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">65000.0</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">-</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">allCoOutp</span><span class="TextSegSigDiff">u</span><span class="TextSegSigDiff">ts.</span>ma<span class="TextSegSigDiff">x</span>Amount].max()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp;&nbsp; </span>ob3PlusLifetimeRemainingElig = [<span class="TextSegSigDiff">ob3</span><span class="TextSegSigDiff">PlusLifetimeRe</span>ma<span class="TextSegSigDiff">iningElig,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">disbursed</span>Amount].max()</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">}</span></td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Write the calculated remaining eligibility values back onto the PLUS override</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Write the calculated remaining eligibility values back onto the PLUS override</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// object for downstream packaging and UI/reporting use.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// object for downstream packaging and UI/reporting use.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">return plusAwardInfo.withParentPlusAnnualRemainingEligibility(ob3PlusAcyRemainingElig)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">return plusAwardInfo.withParentPlusAnnualRemainingEligibility(ob3PlusAcyRemainingElig)</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .withParentPlusAggregateRemainingEligibility(ob3PlusLifetimeRemainingElig)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .withParentPlusAggregateRemainingEligibility(ob3PlusLifetimeRemainingElig)</td>
+</tr>
+</table>
+<br>
+</body>
+</html>

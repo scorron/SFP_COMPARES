@@ -1,0 +1,1172 @@
+﻿<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+.AlignLeft { text-align: left; }
+.AlignCenter { text-align: center; }
+.AlignRight { text-align: right; }
+body { font-family: sans-serif; font-size: 11pt; }
+img.AutoScale { max-width: 100%; max-height: 100%; }
+td { vertical-align: top; padding-left: 4px; padding-right: 4px; }
+
+tr.SectionGap td { font-size: 4px; border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionAll td { border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionBegin td { border-left: none; border-top: none; border-right: 1px solid Black; }
+tr.SectionEnd td { border-left: none; border-top: none; border-bottom: 1px solid Black; border-right: 1px solid Black; }
+tr.SectionMiddle td { border-left: none; border-top: none; border-right: 1px solid Black; }
+tr.SubsectionAll td { border-left: none; border-top: none; border-bottom: 1px solid Gray; border-right: 1px solid Black; }
+tr.SubsectionEnd td { border-left: none; border-top: none; border-bottom: 1px solid Gray; border-right: 1px solid Black; }
+table.fc { border-top: 1px solid Black; border-left: 1px solid Black; width: 100%; font-family: monospace; font-size: 10pt; }
+td.TextItemInsigMod { color: #000000; background-color: #EEEEFF; }
+td.TextItemInsigOrphan { color: #000000; background-color: #FAEEFF; }
+td.TextItemNum { color: #696969; background-color: #F0F0F0; }
+td.TextItemSame { color: #000000; background-color: #FFFFFF; }
+td.TextItemSigMod { color: #000000; background-color: #FFE3E3; }
+td.TextItemSigOrphan { color: #000000; background-color: #F1E3FF; }
+.TextSegInsigDiff { color: #0000FF; }
+.TextSegReplacedDiff { color: #0000FF; font-style: italic; }
+.TextSegSigDiff { color: #FF0000; }
+td.TextItemInsigAdd { color: #000000; background-color: #EEEEFF; }
+td.TextItemInsigDel { color: #000000; background-color: #EEEEFF; text-decoration: line-through; }
+td.TextItemSigAdd { color: #000000; background-color: #FFE3E3; }
+td.TextItemSigDel { color: #000000; background-color: #FFE3E3; text-decoration: line-through; }
+</style>
+<title>Text Compare</title>
+</head>
+<body>
+Text Compare<br>
+Produced: 7/23/2026 1:44:12 PM<br>
+&nbsp; &nbsp;
+<br>
+Mode:&nbsp; All &nbsp;
+<br>
+Left file: C:\SFP\26B\sfa-26b-baseline-configuration-28v5-29\pkg_sched_attrib\GradeLevelProgression\default_grade_level.groovy &nbsp;
+<br>
+Right file: C:\SFP\26B - July 2026\SFA 26B July Baseline Configuration\pkg_sched_attrib\GradeLevelProgression\default_grade_level.groovy &nbsp;
+<br>
+<table class="fc" cellspacing="0" cellpadding="0">
+<tr class="SectionBegin">
+<td class="TextItemSame">/**</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">/**</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* CUSTOMER ATTENTION GUIDE</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* CUSTOMER ATTENTION GUIDE</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* ------------------------</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* ------------------------</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* Review this file in the following order:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* Review this file in the following order:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 1. Search for `professionalProgramCipCodes`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 1. Search for `professionalProgramCipCodes`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the main first-release policy hook. Update it if your institution</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the main first-release policy hook. Update it if your institution</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; needs a different definition of which current programs count as professional.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; needs a different definition of which current programs count as professional.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 2. Search for `if (awy &gt;= 2027)`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 2. Search for `if (awy &gt;= 2027)`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the OB3 override section for 2027+.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the OB3 override section for 2027+.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 3. Search for `JTA1`</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 3. Search for `JTA1`</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; These are testing placeholders used only to prove that all new grade-level</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; These are testing placeholders used only to prove that all new grade-level</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; values 8-13 can be emitted. They should not be treated as a realistic</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; values 8-13 can be emitted. They should not be treated as a realistic</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; institutional data model.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; institutional data model.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* 4. Everything above the Graduate and Professional Program definitions (ie. professionalProgramCipCodes,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* 4. Everything above the Graduate and Professional Program definitions (ie. professionalProgramCipCodes,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; hasProfessionalProgramCipCode, isInGraduateProgram, isInProfessionalProgram)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; hasProfessionalProgramCipCode, isInGraduateProgram, isInProfessionalProgram)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the normal grade-level calculation logic based on units and prior</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; This is the normal grade-level calculation logic based on units and prior</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; progress. Most schools will probably leave this alone unless they already</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; progress. Most schools will probably leave this alone unless they already</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; customize grade-level progression heavily.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*&nbsp; &nbsp; customize grade-level progression heavily.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* First-release practical intent:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* First-release practical intent:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* for 2026 and prior award years, calculate the normal grade level as before for grade levels 1 through 7</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* for 2026 and prior award years, calculate the normal grade level as before for grade levels 1 through 7</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* for 2027+, apply OB3 override behavior to grade levels 8 through 13 to identify if the student is</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* for 2027+, apply OB3 override behavior to grade levels 8 through 13 to identify if the student is</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* graduate or professional</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* graduate or professional</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* Future product direction:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* Future product direction:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* more advanced prior/concurrent graduate/professional grade level determination logic</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* more advanced prior/concurrent graduate/professional grade level determination logic</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;* will be provided in a later release that utilizes OSFA program and NSLDS-driven logic</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;* will be provided in a later release that utilizes OSFA program and NSLDS-driven logic</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;*/</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;*/</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">//file:noinspection UnnecessaryQualifiedReference</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">//file:noinspection UnnecessaryQualifiedReference</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">@groovy.transform.BaseScript(com.oracle.sfp.scripting.api.sdk.autocomplete.GradeLevelProgressionScript)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">@groovy.transform.BaseScript(com.oracle.sfp.scripting.api.sdk.autocomplete.GradeLevelProgressionScript)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">package CHANGE_ME // this should be updated to your actual package name</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">package CHANGE_ME // this should be updated to your actual package name</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.util.*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">import com.oracle.sfp.scripting.api.util.*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Use the term start date for term programs, otherwise the academic-year start.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Use the term start date for term programs, otherwise the academic-year start.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// This defines the cutoff for which current-year periods count toward progression.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// This defines the cutoff for which current-year periods count toward progression.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def referenceDate = program.isTerm() ? term.getStartDate() : acy.getStartDate();</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def referenceDate = program.isTerm() ? term.getStartDate() : acy.getStartDate();</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Sum units from academic years before the current one.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Sum units from academic years before the current one.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// ACTUAL years use completed units; other years use scheduled units.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// ACTUAL years use completed units; other years use scheduled units.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def totalPrevAcyUnits = acys</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def totalPrevAcyUnits = acys</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .findAll { it.getNumber() &lt; acyNo }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .findAll { it.getNumber() &lt; acyNo }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .collect { it.getStatus() == &quot;ACTUAL&quot; ? it.getCompletedUnits() : it.getUnits() }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .collect { it.getStatus() == &quot;ACTUAL&quot; ? it.getCompletedUnits() : it.getUnits() }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .sum(0.0);</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .sum(0.0);</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Sum units from current academic-year payment periods that:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Sum units from current academic-year payment periods that:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// - are not canceled</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// - are not canceled</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// - started before the reference date</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// - started before the reference date</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def totalCurAcyUnits = acy.getLoanPaymentPeriods()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def totalCurAcyUnits = acy.getLoanPaymentPeriods()</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .findAll { it.getStatus() != &quot;CANCELED&quot; &amp;&amp; it.getStartDate() &lt; referenceDate }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .findAll { it.getStatus() != &quot;CANCELED&quot; &amp;&amp; it.getStartDate() &lt; referenceDate }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .collect { it.getUnits() }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .collect { it.getUnits() }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .sum(0.0);</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .sum(0.0);</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Count passed coursework completed before the student's actual program start.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Count passed coursework completed before the student's actual program start.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def totalCreditsCompletedBeforeProgramStartDate = program.getCourses()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def totalCreditsCompletedBeforeProgramStartDate = program.getCourses()</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .findAll {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .findAll {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; it.getSchedulingStatus() == &quot;PASSED&quot; &amp;&amp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; it.getSchedulingStatus() == &quot;PASSED&quot; &amp;&amp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; it.getEndDate() &lt; actualStartDate &amp;&amp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; it.getEndDate() &lt; actualStartDate &amp;&amp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; (it.getIncompleteResolutionDate() == null || it.getIncompleteResolutionDate() &lt; actualStartDate)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; (it.getIncompleteResolutionDate() == null || it.getIncompleteResolutionDate() &lt; actualStartDate)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .collect { it.getUnits() }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .collect { it.getUnits() }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .sum(0.0);</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; .sum(0.0);</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Total academic progress used for the base grade-level calculation.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Total academic progress used for the base grade-level calculation.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def totalCreditUnits = (program.getTotalAcceptedTransferUnits() +</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def totalCreditUnits = (program.getTotalAcceptedTransferUnits() +</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; program.getAssessedUnits() +</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; program.getAssessedUnits() +</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalPrevAcyUnits +</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalPrevAcyUnits +</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCurAcyUnits +</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCurAcyUnits +</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCreditsCompletedBeforeProgramStartDate);</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCreditsCompletedBeforeProgramStartDate);</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Convert total units into academic-year-equivalent progress.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Convert total units into academic-year-equivalent progress.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def creditPerAydUnit = totalCreditUnits / program.getAydUnits();</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def creditPerAydUnit = totalCreditUnits / program.getAydUnits();</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Establish the starting grade level before adding progress.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Establish the starting grade level before adding progress.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def baseGradeLevel = (program.isGraduate()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def baseGradeLevel = (program.isGraduate()</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 6</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 6</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : program.getProgramType() == &quot;CERTIFICATE_POST_BACCALAUREATE&quot;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : program.getProgramType() == &quot;CERTIFICATE_POST_BACCALAUREATE&quot;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 5</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 5</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : 1);</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : 1);</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Add integer progress to the base grade level.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Add integer progress to the base grade level.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def unboundedGradeLevel = baseGradeLevel + creditPerAydUnit.intValue();</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def unboundedGradeLevel = baseGradeLevel + creditPerAydUnit.intValue();</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Apply the standard upper bound by program type.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Apply the standard upper bound by program type.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def isAssociate = program.getProgramType() == &quot;ASSOCIATE&quot;;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def isAssociate = program.getProgramType() == &quot;ASSOCIATE&quot;;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def gradeLevelUb = (isAssociate</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def gradeLevelUb = (isAssociate</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 2</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 2</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : program.isUndergraduate()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : program.isUndergraduate()</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 5</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; ? 5</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : 7);</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; : 7);</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Final pre-OB3 grade level after applying the standard cap.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Final pre-OB3 grade level after applying the standard cap.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def gradeLevel = [unboundedGradeLevel, gradeLevelUb].min();</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def gradeLevel = [unboundedGradeLevel, gradeLevelUb].min();</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// This is the baseline's first-release way to identify graduate vs professional programs.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// This is the baseline's first-release way to identify graduate vs professional programs.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// If your institution uses a different rule than CIP codes, update this section.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// If your institution uses a different rule than CIP codes, update this section.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">//</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">//</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Note:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Note:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Current delivered logic only distinguishes CURRENT graduate vs CURRENT</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Current delivered logic only distinguishes CURRENT graduate vs CURRENT</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// professional program status here. It does not yet implement prior/concurrent</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// professional program status here. It does not yet implement prior/concurrent</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// NSLDS-history-based scenarios.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// NSLDS-history-based scenarios.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">//</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">//</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// In this example we are defining whether the student is currently in a graduate program</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// In this example we are defining whether the student is currently in a graduate program</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// by checking their their SAFI's &lt;ProgramType&gt;, or if they are in a professional program by checking</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// by checking their their SAFI's &lt;ProgramType&gt;, or if they are in a professional program by checking</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">// their SAFI's &lt;ProgramType&gt; and &lt;ProgramCipCode&gt;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// their SAFI's &lt;ProgramType&gt; and &lt;ProgramCipCode&gt;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSigMod">def professionalProgramCipCodes = [<span class="TextSegSigDiff">&quot;01.80&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;22.01&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;39.06&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;42.28&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;51.01&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;51.04&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;51.12&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;51.17&quot;,</span><span class="TextSegInsigDiff"> </span><span class="TextSegSigDiff">&quot;51.20&quot;]</span></td>
+<td class="AlignCenter">&lt;&gt;</td>
+<td class="TextItemSigMod">def professionalProgramCipCodes = [</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;01.8001&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;22.0101&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;39.0602&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;39.0605&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2801&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2803&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2805&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2807&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2810&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2811&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2812&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;42.2899&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0101&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0202&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0203&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0401&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0809&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0912&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.0913&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.1201&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.1202&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.1203&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.1701&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.2001&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.2306&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.2308&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.3801&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.3804&quot;,</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegInsigDiff">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; </span><span class="TextSegSigDiff">&quot;51.3818&quot;</span></td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSigMod"><span class="TextSegSigDiff">]</span></td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemInsigMod">&nbsp;</td>
+</tr>
+<tr class="SectionBegin">
+<td class="TextItemSame">def hasProfessionalProgramCipCode = professionalProgramCipCodes.contains(program.getCipCode())</td>
+<td class="AlignCenter">=</td>
+<td class="TextItemSame">def hasProfessionalProgramCipCode = professionalProgramCipCodes.contains(program.getCipCode())</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def isInGraduateProgram = program.isGraduate()</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def isInGraduateProgram = program.isGraduate()</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">def isInProfessionalProgram = (isInGraduateProgram &amp;&amp; hasProfessionalProgramCipCode)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">def isInProfessionalProgram = (isInGraduateProgram &amp;&amp; hasProfessionalProgramCipCode)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// This commented block shows the simpler conceptual first-release business rule:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// This commented block shows the simpler conceptual first-release business rule:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// - graduate -&gt; 8</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// - graduate -&gt; 8</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// - professional -&gt; 10</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// - professional -&gt; 10</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// For the first release, this is the active logic.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// For the first release, this is the active logic.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">if (awy &gt;= 2027) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">if (awy &gt;= 2027) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 8</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 8</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 10</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 10</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">}</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">}</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// CUSTOMER REVIEW AREA:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// The JTA1/JTA2/JTA3 mapping below is testing logic</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// The JTA1/JTA2/JTA3 mapping below is testing logic</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// meant to prove that values 8-13 can be output. It is not expected to be the</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// meant to prove that values 8-13 can be output. It is not expected to be the</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// realistic long-term institutional model for customers.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// realistic long-term institutional model for customers.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">//</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">//</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// In the near term, most schools should focus on:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// In the near term, most schools should focus on:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// - how they classify current programs as graduate vs professional</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// - how they classify current programs as graduate vs professional</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// - whether they need any institutional specific logic beyond the SAFI to make that decision</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// - whether they need any institutional specific logic beyond the SAFI to make that decision</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">/*</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">/*</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">OB3 grade-level meanings from ED regulations:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">OB3 grade-level meanings from ED regulations:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">- 8&nbsp; = Graduate Never Professional</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">- 8&nbsp; = Graduate Never Professional</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">- 9&nbsp; = Graduate Was Professional</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">- 9&nbsp; = Graduate Was Professional</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">- 10 = Professional Never Graduate</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">- 10 = Professional Never Graduate</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">- 11 = Professional Was Graduate</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">- 11 = Professional Was Graduate</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">- 12 = Graduate Concurrent Enrollment</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">- 12 = Graduate Concurrent Enrollment</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">- 13 = Professional Concurrent Enrollment</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">- 13 = Professional Concurrent Enrollment</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">*/</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">*/</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">/*if (awy &gt;= 2027) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">/*if (awy &gt;= 2027) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram &amp;&amp; program.getCode() == &quot;JTA1&quot;) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram &amp;&amp; program.getCode() == &quot;JTA1&quot;) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 8</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 8</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram &amp;&amp; program.getCode() == &quot;JTA2&quot;) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram &amp;&amp; program.getCode() == &quot;JTA2&quot;) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 9</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 9</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram &amp;&amp; program.getCode() == &quot;JTA3&quot;) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram &amp;&amp; program.getCode() == &quot;JTA3&quot;) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 10</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 10</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram &amp;&amp; program.getCode() == &quot;JTA4&quot;) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram &amp;&amp; program.getCode() == &quot;JTA4&quot;) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 11</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 11</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram &amp;&amp; program.getCode() == &quot;JTA5&quot;) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInGraduateProgram &amp;&amp; program.getCode() == &quot;JTA5&quot;) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 12</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 12</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram &amp;&amp; program.getCode() == &quot;JTA6&quot;) {</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; if (isInProfessionalProgram &amp;&amp; program.getCode() == &quot;JTA6&quot;) {</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 13</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel = 13</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp;&nbsp; }</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">}*/</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">}*/</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Future product context only:</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Future product context only:</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// More sophisticated prior/concurrent graduate/professional scenarios will</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// More sophisticated prior/concurrent graduate/professional scenarios will</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// likely depend on future OSFA-delivered NSLDS FAH/TSM-based logic. Customers</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// likely depend on future OSFA-delivered NSLDS FAH/TSM-based logic. Customers</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// can build institutional specific logic themselves if desired.</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// can build institutional specific logic themselves if desired.</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Log statement to output values of variables above</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Log statement to output values of variables above</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">log.debug(&quot;actualStartDate={}, referenceDate={}, totalPrevAcyUnits={}, totalCurAcyUnits={}, totalCreditsCompletedBeforeProgramStartDate={}, totalCreditUnits={}, creditPerAydUnit={}, baseGradeLevel={}, isAssociate={}, gradeLevelUb={}, gradeLevel={}, hasProfessionalProgramCipCode={}, isInGraduateProgram={}, isInProfessionalProgram={}&quot;,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">log.debug(&quot;actualStartDate={}, referenceDate={}, totalPrevAcyUnits={}, totalCurAcyUnits={}, totalCreditsCompletedBeforeProgramStartDate={}, totalCreditUnits={}, creditPerAydUnit={}, baseGradeLevel={}, isAssociate={}, gradeLevelUb={}, gradeLevel={}, hasProfessionalProgramCipCode={}, isInGraduateProgram={}, isInProfessionalProgram={}&quot;,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; actualStartDate,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; actualStartDate,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; referenceDate,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; referenceDate,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalPrevAcyUnits,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalPrevAcyUnits,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCurAcyUnits,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCurAcyUnits,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCreditsCompletedBeforeProgramStartDate,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCreditsCompletedBeforeProgramStartDate,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCreditUnits,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; totalCreditUnits,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; creditPerAydUnit,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; creditPerAydUnit,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; baseGradeLevel,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; baseGradeLevel,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; isAssociate,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; isAssociate,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevelUb,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevelUb,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; gradeLevel,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; hasProfessionalProgramCipCode,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; hasProfessionalProgramCipCode,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; isInGraduateProgram,</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; isInGraduateProgram,</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; isInProfessionalProgram</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; isInProfessionalProgram</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">)</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">)</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">&nbsp;</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">&nbsp;</td>
+</tr>
+<tr class="SectionMiddle">
+<td class="TextItemSame">// Return the final calculated grade level</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">// Return the final calculated grade level</td>
+</tr>
+<tr class="SectionEnd">
+<td class="TextItemSame">return gradeLevel</td>
+<td class="AlignCenter">&nbsp;</td>
+<td class="TextItemSame">return gradeLevel</td>
+</tr>
+</table>
+<br>
+</body>
+</html>
